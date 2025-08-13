@@ -1,0 +1,382 @@
+***STARTING GEOMETRY***
+xShift;        Before: 7.49027; After: 7.49027
+crossingAngle; Before: -40.0693; After: -40.0693
+axialRotation; Before: -29.4384; After: -29.4384
+zShift;        Before: 2.85102; After: 2.85102
+
+axialRotationPrime; Before: 88.4093; After: 88.4093
+zShiftPrime;        Before: 2.67716; After: 2.67716
+
+Starting Repack Cycles
+MCAccept 0 xShift: 7.54626 crossingAngle: -40.0693 axialRotation: -29.4384 zShift: 2.85102 energy: 6.85938
+MCAccept 1 xShift: 7.54626 crossingAngle: -40.0693 axialRotation: -29.4384 zShift: 2.90715 energy: 6.89227
+MCAccept 2 xShift: 7.54626 crossingAngle: -40.0693 axialRotation: -29.4384 zShift: 2.90176 energy: 6.88905
+MCAccept 3 xShift: 7.57449 crossingAngle: -40.0693 axialRotation: -29.4384 zShift: 2.90176 energy: 6.36165
+MCAccept 4 xShift: 7.49283 crossingAngle: -40.0693 axialRotation: -29.4384 zShift: 2.90176 energy: 8.23602
+MCAccept 5 xShift: 7.49283 crossingAngle: -40.5692 axialRotation: -29.4384 zShift: 2.90176 energy: 8.20833
+MCAccept 6 xShift: 7.49283 crossingAngle: -40.5692 axialRotation: -29.4384 zShift: 2.87366 energy: 8.19439
+MCAccept 7 xShift: 7.49283 crossingAngle: -40.5692 axialRotation: -29.4384 zShift: 2.87671 energy: 8.19589
+MCAccept 8 xShift: 7.56316 crossingAngle: -40.5692 axialRotation: -29.4384 zShift: 2.87671 energy: 7.24662
+MCAccept 9 xShift: 7.56316 crossingAngle: -40.5692 axialRotation: -29.4384 zShift: 2.93601 energy: 6.97989
+MCAccept 10 xShift: 7.56316 crossingAngle: -40.5692 axialRotation: -29.4384 zShift: 2.91847 energy: 6.97292
+MCAccept 11 xShift: 7.56316 crossingAngle: -40.7234 axialRotation: -29.4384 zShift: 2.91847 energy: 7.36257
+MCReject   xShift: 7.55236 crossingAngle: -40.7234 axialRotation: -29.4384 zShift: 2.91847 energy: 7.23007
+MCReject   xShift: 7.56316 crossingAngle: -40.7234 axialRotation: -29.4384 zShift: 2.86262 energy: 7.05635
+MCAccept 12 xShift: 7.64024 crossingAngle: -40.7234 axialRotation: -29.4384 zShift: 2.91847 energy: 6.23334
+MCAccept 13 xShift: 7.64024 crossingAngle: -40.5719 axialRotation: -29.4384 zShift: 2.91847 energy: 6.06721
+MCAccept 14 xShift: 7.66639 crossingAngle: -40.5719 axialRotation: -29.4384 zShift: 2.91847 energy: 5.887
+MCAccept 15 xShift: 7.66639 crossingAngle: -40.6813 axialRotation: -29.4384 zShift: 2.91847 energy: 5.996
+MCAccept 16 xShift: 7.66639 crossingAngle: -40.6813 axialRotation: -29.4384 zShift: 2.83874 energy: 6.02349
+MCAccept 17 xShift: 7.66639 crossingAngle: -40.8416 axialRotation: -29.4384 zShift: 2.83874 energy: 6.19125
+MCAccept 18 xShift: 7.66639 crossingAngle: -40.6389 axialRotation: -29.4384 zShift: 2.83874 energy: 5.98052
+MCAccept 19 xShift: 7.63062 crossingAngle: -40.6389 axialRotation: -29.4384 zShift: 2.83874 energy: 6.31716
+MCAccept 20 xShift: 7.63062 crossingAngle: -40.7637 axialRotation: -29.4384 zShift: 2.83874 energy: 6.40673
+MCAccept 21 xShift: 7.63062 crossingAngle: -40.4272 axialRotation: -29.4384 zShift: 2.83874 energy: 6.03884
+MCAccept 22 xShift: 7.63062 crossingAngle: -40.9535 axialRotation: -29.4384 zShift: 2.83874 energy: 6.54668
+MCAccept 23 xShift: 7.58414 crossingAngle: -40.9535 axialRotation: -29.4384 zShift: 2.83874 energy: 6.96289
+MCAccept 24 xShift: 7.58414 crossingAngle: -40.9535 axialRotation: -29.4384 zShift: 2.82487 energy: 6.95713
+MCAccept 25 xShift: 7.58414 crossingAngle: -40.9535 axialRotation: -29.4384 zShift: 2.85675 energy: 6.97033
+MCAccept 26 xShift: 7.58414 crossingAngle: -40.9535 axialRotation: -29.4384 zShift: 2.90048 energy: 7.25673
+MCAccept 27 xShift: 7.58414 crossingAngle: -40.9535 axialRotation: -29.4384 zShift: 2.95125 energy: 7.00466
+MCAccept 28 xShift: 7.58414 crossingAngle: -40.8322 axialRotation: -29.4384 zShift: 2.95125 energy: 6.91588
+MCAccept 29 xShift: 7.58414 crossingAngle: -40.6993 axialRotation: -29.4384 zShift: 2.95125 energy: 7.10069
+MCAccept 30 xShift: 7.58414 crossingAngle: -40.6993 axialRotation: -29.4384 zShift: 2.97732 energy: 6.82974
+MCAccept 31 xShift: 7.6075 crossingAngle: -40.6993 axialRotation: -29.4384 zShift: 2.97732 energy: 6.59811
+MCAccept 32 xShift: 7.6075 crossingAngle: -40.6993 axialRotation: -29.4384 zShift: 2.95671 energy: 6.59157
+MCReject   xShift: 7.5452 crossingAngle: -40.6993 axialRotation: -29.4384 zShift: 2.95671 energy: 7.33326
+MCAccept 33 xShift: 7.6075 crossingAngle: -40.6993 axialRotation: -29.4384 zShift: 2.84265 energy: 6.54443
+MCAccept 34 xShift: 7.6075 crossingAngle: -40.6993 axialRotation: -29.4384 zShift: 2.92198 energy: 6.57947
+MCAccept 35 xShift: 7.6075 crossingAngle: -40.6993 axialRotation: -29.4384 zShift: 2.88411 energy: 6.56303
+MCAccept 36 xShift: 7.6075 crossingAngle: -40.694 axialRotation: -29.4384 zShift: 2.88411 energy: 6.55928
+MCAccept 37 xShift: 7.6075 crossingAngle: -40.694 axialRotation: -29.4384 zShift: 2.83933 energy: 6.53914
+MCAccept 38 xShift: 7.61966 crossingAngle: -40.694 axialRotation: -29.4384 zShift: 2.83933 energy: 6.43774
+MCAccept 39 xShift: 7.61966 crossingAngle: -40.4009 axialRotation: -29.4384 zShift: 2.83933 energy: 6.13341
+MCAccept 40 xShift: 7.66022 crossingAngle: -40.4009 axialRotation: -29.4384 zShift: 2.83933 energy: 5.78021
+MCAccept 41 xShift: 7.66394 crossingAngle: -40.4009 axialRotation: -29.4384 zShift: 2.83933 energy: 5.75901
+MCAccept 42 xShift: 7.66394 crossingAngle: -40.4009 axialRotation: -29.4384 zShift: 2.98413 energy: 5.70811
+MCAccept 43 xShift: 7.63059 crossingAngle: -40.4009 axialRotation: -29.4384 zShift: 2.98413 energy: 5.94508
+MCAccept 44 xShift: 7.62486 crossingAngle: -40.4009 axialRotation: -29.4384 zShift: 2.98413 energy: 5.9982
+MCAccept 45 xShift: 7.68939 crossingAngle: -40.4009 axialRotation: -29.4384 zShift: 2.98413 energy: 5.5978
+MCAccept 46 xShift: 7.68939 crossingAngle: -40.4009 axialRotation: -29.4384 zShift: 2.95967 energy: 5.60883
+MCAccept 47 xShift: 7.68939 crossingAngle: -40.312 axialRotation: -29.4384 zShift: 2.95967 energy: 5.52667
+MCAccept 48 xShift: 7.68939 crossingAngle: -40.3019 axialRotation: -29.4384 zShift: 2.95967 energy: 5.51744
+MCAccept 49 xShift: 7.65801 crossingAngle: -40.3019 axialRotation: -29.4384 zShift: 2.95967 energy: 5.65982
+MCAccept 50 xShift: 7.65801 crossingAngle: -40.3019 axialRotation: -29.4384 zShift: 2.96121 energy: 5.65921
+MCAccept 51 xShift: 7.66723 crossingAngle: -40.3019 axialRotation: -29.4384 zShift: 2.96121 energy: 5.60841
+MCAccept 52 xShift: 7.68039 crossingAngle: -40.3019 axialRotation: -29.4384 zShift: 2.96121 energy: 5.54902
+MCAccept 53 xShift: 7.68039 crossingAngle: -40.8825 axialRotation: -29.4384 zShift: 2.96121 energy: 6.1099
+MCAccept 54 xShift: 7.68039 crossingAngle: -40.8825 axialRotation: -29.4384 zShift: 2.97187 energy: 6.10461
+MCAccept 55 xShift: 7.68039 crossingAngle: -40.8825 axialRotation: -29.4384 zShift: 2.96331 energy: 6.10893
+MCAccept 56 xShift: 7.68039 crossingAngle: -40.8825 axialRotation: -29.4384 zShift: 2.97038 energy: 6.10544
+MCAccept 57 xShift: 7.68039 crossingAngle: -40.8825 axialRotation: -29.4384 zShift: 2.8978 energy: 6.13758
+MCAccept 58 xShift: 7.68039 crossingAngle: -40.8825 axialRotation: -29.4384 zShift: 2.86076 energy: 6.15051
+MCAccept 59 xShift: 7.68943 crossingAngle: -40.8825 axialRotation: -29.4384 zShift: 2.86076 energy: 6.11751
+MCAccept 60 xShift: 7.68943 crossingAngle: -40.9447 axialRotation: -29.4384 zShift: 2.86076 energy: 6.18079
+MCAccept 61 xShift: 7.68943 crossingAngle: -40.9447 axialRotation: -29.4384 zShift: 2.9101 energy: 6.16191
+MCAccept 62 xShift: 7.68943 crossingAngle: -40.3763 axialRotation: -29.4384 zShift: 2.9101 energy: 5.60477
+MCAccept 63 xShift: 7.68943 crossingAngle: -40.3763 axialRotation: -29.4384 zShift: 2.98249 energy: 5.57578
+MCAccept 64 xShift: 7.68943 crossingAngle: -40.4785 axialRotation: -29.4384 zShift: 2.98249 energy: 5.67106
+MCAccept 65 xShift: 7.68943 crossingAngle: -40.4785 axialRotation: -29.4384 zShift: 2.98838 energy: 5.66791
+MCAccept 66 xShift: 7.68704 crossingAngle: -40.4785 axialRotation: -29.4384 zShift: 2.98838 energy: 5.67601
+MCReject   xShift: 7.68704 crossingAngle: -40.3341 axialRotation: -29.4384 zShift: 2.98838 energy: 5.82037
+MCAccept 67 xShift: 7.68704 crossingAngle: -39.959 axialRotation: -29.4384 zShift: 2.98838 energy: 5.21382
+MCAccept 68 xShift: 7.68704 crossingAngle: -39.9256 axialRotation: -29.4384 zShift: 2.98838 energy: 5.18622
+MCReject   xShift: 7.68704 crossingAngle: -40.0027 axialRotation: -29.4384 zShift: 2.98838 energy: 5.54302
+MCAccept 69 xShift: 7.67429 crossingAngle: -39.9256 axialRotation: -29.4384 zShift: 2.98838 energy: 5.23581
+MCAccept 70 xShift: 7.67429 crossingAngle: -40.1586 axialRotation: -29.4384 zShift: 2.98838 energy: 5.43458
+MCAccept 71 xShift: 7.67429 crossingAngle: -40.1586 axialRotation: -29.4384 zShift: 2.98716 energy: 5.43515
+MCAccept 72 xShift: 7.67429 crossingAngle: -40.1586 axialRotation: -29.4384 zShift: 2.90304 energy: 5.46343
+MCAccept 73 xShift: 7.67429 crossingAngle: -40.1586 axialRotation: -29.4384 zShift: 2.92086 energy: 5.4584
+MCAccept 74 xShift: 7.67429 crossingAngle: -40.0585 axialRotation: -29.4384 zShift: 2.92086 energy: 5.36944
+MCAccept 75 xShift: 7.67847 crossingAngle: -40.0585 axialRotation: -29.4384 zShift: 2.92086 energy: 5.35193
+MCAccept 76 xShift: 7.67847 crossingAngle: -40.216 axialRotation: -29.4384 zShift: 2.92086 energy: 5.49266
+MCAccept 77 xShift: 7.67847 crossingAngle: -40.216 axialRotation: -29.4384 zShift: 2.89561 energy: 5.50011
+MCAccept 78 xShift: 7.67847 crossingAngle: -40.216 axialRotation: -29.4384 zShift: 2.87186 energy: 5.50711
+MCAccept 79 xShift: 7.67847 crossingAngle: -39.9825 axialRotation: -29.4384 zShift: 2.87186 energy: 5.29846
+MCAccept 80 xShift: 7.67847 crossingAngle: -39.9825 axialRotation: -29.4384 zShift: 2.89661 energy: 5.29215
+MCAccept 81 xShift: 7.67847 crossingAngle: -39.9309 axialRotation: -29.4384 zShift: 2.89661 energy: 5.24783
+MCAccept 82 xShift: 7.67847 crossingAngle: -39.9309 axialRotation: -29.4384 zShift: 2.91779 energy: 5.2427
+MCReject   xShift: 7.67847 crossingAngle: -40.0225 axialRotation: -29.4384 zShift: 2.91779 energy: 5.32129
+MCAccept 83 xShift: 7.67847 crossingAngle: -39.9309 axialRotation: -29.4384 zShift: 2.88683 energy: 5.25022
+MCAccept 84 xShift: 7.67847 crossingAngle: -39.4425 axialRotation: -29.4384 zShift: 2.88683 energy: 4.86563
+MCAccept 85 xShift: 7.653 crossingAngle: -39.4425 axialRotation: -29.4384 zShift: 2.88683 energy: 4.99361
+MCReject   xShift: 7.653 crossingAngle: -39.4425 axialRotation: -29.4384 zShift: 2.89445 energy: 5.32713
+MCAccept 86 xShift: 7.653 crossingAngle: -39.4129 axialRotation: -29.4384 zShift: 2.88683 energy: 4.97278
+MCAccept 87 xShift: 7.653 crossingAngle: -39.4129 axialRotation: -29.4384 zShift: 2.95391 energy: 4.96883
+MCAccept 88 xShift: 7.653 crossingAngle: -39.2998 axialRotation: -29.4384 zShift: 2.95391 energy: 4.89561
+MCReject   xShift: 7.653 crossingAngle: -39.2998 axialRotation: -29.4499 zShift: 2.95391 energy: 5.2311
+MCAccept 89 xShift: 7.653 crossingAngle: -39.2998 axialRotation: -29.4384 zShift: 2.95712 energy: 4.89565
+MCReject   xShift: 7.653 crossingAngle: -39.2998 axialRotation: -29.1963 zShift: 2.95712 energy: 4.90948
+MCReject   xShift: 7.653 crossingAngle: -39.2998 axialRotation: -29.1504 zShift: 2.95712 energy: 5.26328
+MCReject   xShift: 7.653 crossingAngle: -39.5984 axialRotation: -29.4384 zShift: 2.95712 energy: 5.09942
+MCAccept 90 xShift: 7.653 crossingAngle: -39.2998 axialRotation: -29.4384 zShift: 3.00004 energy: 4.89408
+MCAccept 91 xShift: 7.653 crossingAngle: -39.2998 axialRotation: -29.4384 zShift: 3.0865 energy: 4.88463
+MCAccept 92 xShift: 7.653 crossingAngle: -39.2205 axialRotation: -29.4384 zShift: 3.0865 energy: 4.84295
+MCReject   xShift: 7.653 crossingAngle: -39.5872 axialRotation: -29.4384 zShift: 3.0865 energy: 5.0607
+MCAccept 93 xShift: 7.65236 crossingAngle: -39.2205 axialRotation: -29.4384 zShift: 3.0865 energy: 4.84705
+MCAccept 94 xShift: 7.65236 crossingAngle: -39.2837 axialRotation: -29.4384 zShift: 3.0865 energy: 4.87995
+MCReject   xShift: 7.65236 crossingAngle: -39.2837 axialRotation: -29.4384 zShift: 3.08667 energy: 5.21017
+MCReject   xShift: 7.65236 crossingAngle: -39.2992 axialRotation: -29.4384 zShift: 3.0865 energy: 4.88838
+MCReject   xShift: 7.65236 crossingAngle: -39.2837 axialRotation: -29.0095 zShift: 3.0865 energy: 4.87172
+MCReject   xShift: 7.65236 crossingAngle: -39.2837 axialRotation: -29.5463 zShift: 3.0865 energy: 4.8984
+MCReject   xShift: 7.62591 crossingAngle: -39.2837 axialRotation: -29.4384 zShift: 3.0865 energy: 5.07968
+MCReject   xShift: 7.65236 crossingAngle: -39.2837 axialRotation: -29.4384 zShift: 3.07134 energy: 4.88101
+MCReject   xShift: 7.65236 crossingAngle: -39.2837 axialRotation: -29.6359 zShift: 3.0865 energy: 4.91909
+MCReject   xShift: 7.65236 crossingAngle: -39.2837 axialRotation: -29.7094 zShift: 3.0865 energy: 4.9398
+MCReject   xShift: 7.65236 crossingAngle: -39.2837 axialRotation: -29.4384 zShift: 3.05292 energy: 4.88255
+MCReject   xShift: 7.65236 crossingAngle: -39.2837 axialRotation: -29.4384 zShift: 3.1038 energy: 4.87899
+MCReject   xShift: 7.65236 crossingAngle: -39.2837 axialRotation: -29.2374 zShift: 3.0865 energy: 4.86352
+MCAccept 95 xShift: 7.67614 crossingAngle: -39.2837 axialRotation: -29.4384 zShift: 3.0865 energy: 4.75173
+MCAccept 96 xShift: 7.67614 crossingAngle: -39.3098 axialRotation: -29.4384 zShift: 3.0865 energy: 4.76617
+MCAccept 97 xShift: 7.67614 crossingAngle: -39.1386 axialRotation: -29.4384 zShift: 3.0865 energy: 4.67787
+MCAccept 98 xShift: 7.67614 crossingAngle: -39.2844 axialRotation: -29.4384 zShift: 3.0865 energy: 4.75215
+MCAccept 99 xShift: 7.67614 crossingAngle: -39.3467 axialRotation: -29.4384 zShift: 3.0865 energy: 4.78714
+MCAccept 100 xShift: 7.67614 crossingAngle: -39.3467 axialRotation: -29.4384 zShift: 3.07921 energy: 4.78813
+MCReject   xShift: 7.67614 crossingAngle: -39.4572 axialRotation: -29.4384 zShift: 3.07921 energy: 5.17181
+MCReject   xShift: 7.67614 crossingAngle: -39.5975 axialRotation: -29.4384 zShift: 3.07921 energy: 4.94732
+MCReject   xShift: 7.67614 crossingAngle: -39.4505 axialRotation: -29.4384 zShift: 3.07921 energy: 4.85077
+MCReject   xShift: 7.67614 crossingAngle: -39.3467 axialRotation: -29.4384 zShift: 3.07724 energy: 4.7884
+MCReject   xShift: 7.63311 crossingAngle: -39.3467 axialRotation: -29.4384 zShift: 3.07921 energy: 5.05402
+MCReject   xShift: 7.63976 crossingAngle: -39.3467 axialRotation: -29.4384 zShift: 3.07921 energy: 5.0024
+MCReject   xShift: 7.67614 crossingAngle: -39.3467 axialRotation: -29.6643 zShift: 3.07921 energy: 4.81701
+MCReject   xShift: 7.67614 crossingAngle: -39.3467 axialRotation: -29.6872 zShift: 3.07921 energy: 4.82155
+MCReject   xShift: 7.67614 crossingAngle: -39.7124 axialRotation: -29.4384 zShift: 3.07921 energy: 5.02862
+MCReject   xShift: 7.64935 crossingAngle: -39.3467 axialRotation: -29.4384 zShift: 3.07921 energy: 4.93506
+MCAccept 101 xShift: 7.67614 crossingAngle: -39.2968 axialRotation: -29.4384 zShift: 3.07921 energy: 4.75972
+MCReject   xShift: 7.63359 crossingAngle: -39.2968 axialRotation: -29.4384 zShift: 3.07921 energy: 5.02247
+MCReject   xShift: 7.67614 crossingAngle: -39.3973 axialRotation: -29.4384 zShift: 3.07921 energy: 4.81808
+MCReject   xShift: 7.67614 crossingAngle: -39.2762 axialRotation: -29.4384 zShift: 3.07921 energy: 5.07495
+MCReject   xShift: 7.67614 crossingAngle: -39.2968 axialRotation: -29.6894 zShift: 3.07921 energy: 4.79866
+MCReject   xShift: 7.59311 crossingAngle: -39.2968 axialRotation: -29.4384 zShift: 3.07921 energy: 5.4303
+MCAccept 102 xShift: 7.67614 crossingAngle: -39.2523 axialRotation: -29.4384 zShift: 3.07921 energy: 4.7354
+MCAccept 103 xShift: 7.67614 crossingAngle: -39.2232 axialRotation: -29.4384 zShift: 3.07921 energy: 4.72007
+MCAccept 104 xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.68156
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.24 zShift: 3.07921 energy: 4.66459
+MCReject   xShift: 7.67614 crossingAngle: -39.0856 axialRotation: -29.4384 zShift: 3.07921 energy: 4.6534
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.09058 energy: 4.68148
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07922 energy: 4.68156
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.09097 energy: 4.68148
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.09395 energy: 4.68149
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.1738 zShift: 3.07921 energy: 5.00885
+MCReject   xShift: 7.56212 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 5.79795
+MCReject   xShift: 7.67614 crossingAngle: -39.3085 axialRotation: -29.4384 zShift: 3.07921 energy: 4.76626
+MCReject   xShift: 7.67378 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.69238
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.00435 energy: 4.68502
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.2239 zShift: 3.07921 energy: 4.6642
+MCReject   xShift: 7.67614 crossingAngle: -39.1212 axialRotation: -29.4384 zShift: 3.07921 energy: 4.66967
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.10549 energy: 4.68158
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4705 zShift: 3.07921 energy: 4.68646
+MCReject   xShift: 7.67614 crossingAngle: -39.2236 axialRotation: -29.4384 zShift: 3.07921 energy: 4.72024
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.09508 energy: 4.68149
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.09851 energy: 4.68151
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -30.0749 zShift: 3.07921 energy: 4.90373
+MCReject   xShift: 7.67614 crossingAngle: -39.4106 axialRotation: -29.4384 zShift: 3.07921 energy: 4.82613
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.0401 energy: 5.02072
+MCReject   xShift: 7.69849 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.59957
+MCReject   xShift: 7.71541 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.5607
+MCReject   xShift: 7.67614 crossingAngle: -39.2439 axialRotation: -29.4384 zShift: 3.07921 energy: 4.73097
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.09212 energy: 5.01384
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.078 zShift: 3.07921 energy: 4.66728
+MCReject   xShift: 7.67614 crossingAngle: -39.4462 axialRotation: -29.4384 zShift: 3.07921 energy: 4.84812
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.1268 zShift: 3.07921 energy: 4.66494
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.03109 energy: 4.6832
+MCReject   xShift: 7.67614 crossingAngle: -39.2349 axialRotation: -29.4384 zShift: 3.07921 energy: 4.7262
+MCReject   xShift: 7.65466 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.79636
+MCReject   xShift: 7.67777 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.67432
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.06045 energy: 4.68194
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.9568 zShift: 3.07921 energy: 4.84131
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.10151 energy: 4.68153
+MCReject   xShift: 7.67614 crossingAngle: -39.0932 axialRotation: -29.4384 zShift: 3.07921 energy: 4.6568
+MCReject   xShift: 7.67614 crossingAngle: -38.9967 axialRotation: -29.4384 zShift: 3.07921 energy: 4.61597
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.08126 energy: 4.68153
+MCReject   xShift: 7.6686 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.71765
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -28.7714 zShift: 3.07921 energy: 4.71174
+MCReject   xShift: 7.71839 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.5558
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.11185 energy: 4.68169
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.05467 energy: 4.68213
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.08682 energy: 4.68149
+MCReject   xShift: 7.67614 crossingAngle: -39.1088 axialRotation: -29.4384 zShift: 3.07921 energy: 4.99974
+MCReject   xShift: 7.67614 crossingAngle: -38.9339 axialRotation: -29.4384 zShift: 3.07921 energy: 4.9381
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.2873 zShift: 3.07921 energy: 4.66657
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.5663 zShift: 3.07921 energy: 4.70484
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.11197 energy: 4.68169
+MCReject   xShift: 7.68423 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.64767
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07733 energy: 4.68158
+MCReject   xShift: 7.66213 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.75218
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.7014 zShift: 3.07921 energy: 5.06353
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4155 zShift: 3.07921 energy: 4.67842
+MCReject   xShift: 7.67614 crossingAngle: -39.281 axialRotation: -29.4384 zShift: 3.07921 energy: 4.75101
+MCReject   xShift: 7.67614 crossingAngle: -39.2861 axialRotation: -29.4384 zShift: 3.07921 energy: 4.75378
+MCReject   xShift: 7.67614 crossingAngle: -39.1942 axialRotation: -29.4384 zShift: 3.07921 energy: 4.70519
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.02839 energy: 4.68336
+MCReject   xShift: 7.63543 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.93214
+MCReject   xShift: 7.6835 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.65051
+MCReject   xShift: 7.67614 crossingAngle: -39.2114 axialRotation: -29.4384 zShift: 3.07921 energy: 4.71394
+MCReject   xShift: 7.67917 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.66831
+MCReject   xShift: 7.67614 crossingAngle: -39.3845 axialRotation: -29.4384 zShift: 3.07921 energy: 4.81036
+MCReject   xShift: 7.67117 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.70487
+MCReject   xShift: 7.67614 crossingAngle: -39.3083 axialRotation: -29.4384 zShift: 3.07921 energy: 4.76614
+MCReject   xShift: 7.67614 crossingAngle: -39.3171 axialRotation: -29.4384 zShift: 3.07921 energy: 4.77113
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.9393 zShift: 3.07921 energy: 4.83293
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.2788 zShift: 3.07921 energy: 4.66613
+MCReject   xShift: 7.67614 crossingAngle: -39.0915 axialRotation: -29.4384 zShift: 3.07921 energy: 4.99285
+MCReject   xShift: 7.67227 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.69952
+MCReject   xShift: 7.65625 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.78659
+MCReject   xShift: 7.67614 crossingAngle: -39.2721 axialRotation: -29.4384 zShift: 3.07921 energy: 4.74614
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.12934 energy: 4.6822
+MCReject   xShift: 7.64274 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.87664
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.6827 zShift: 3.07921 energy: 4.73491
+MCReject   xShift: 7.67614 crossingAngle: -39.104 axialRotation: -29.4384 zShift: 3.07921 energy: 4.66171
+MCReject   xShift: 7.67614 crossingAngle: -39.3357 axialRotation: -29.4384 zShift: 3.07921 energy: 4.78174
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.10236 energy: 4.68154
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.05471 energy: 4.68213
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.5826 zShift: 3.07921 energy: 4.70855
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.06229 energy: 4.68189
+MCReject   xShift: 7.67614 crossingAngle: -39.2782 axialRotation: -29.4384 zShift: 3.07921 energy: 4.74944
+MCReject   xShift: 7.67614 crossingAngle: -38.7517 axialRotation: -29.4384 zShift: 3.07921 energy: 4.53867
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.11397 energy: 5.01172
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.06663 energy: 4.68178
+MCReject   xShift: 7.67614 crossingAngle: -39.0593 axialRotation: -29.4384 zShift: 3.07921 energy: 4.64184
+MCReject   xShift: 7.67614 crossingAngle: -39.3141 axialRotation: -29.4384 zShift: 3.07921 energy: 4.76945
+MCReject   xShift: 7.72021 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.55308
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07205 energy: 5.01619
+MCReject   xShift: 7.73545 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.53842
+MCReject   xShift: 7.67614 crossingAngle: -39.2032 axialRotation: -29.4384 zShift: 3.07921 energy: 4.70973
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.08989 energy: 4.68148
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.5289 zShift: 3.07921 energy: 4.697
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.09293 energy: 4.68149
+MCReject   xShift: 7.67614 crossingAngle: -39.2224 axialRotation: -29.4384 zShift: 3.07921 energy: 4.71962
+MCReject   xShift: 7.67614 crossingAngle: -39.1426 axialRotation: -29.4384 zShift: 3.07921 energy: 4.67976
+MCReject   xShift: 7.67614 crossingAngle: -39.1561 axialRotation: -29.4384 zShift: 3.07921 energy: 4.6863
+MCReject   xShift: 7.69465 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.6111
+MCReject   xShift: 7.67614 crossingAngle: -38.8846 axialRotation: -29.4384 zShift: 3.07921 energy: 4.57564
+MCReject   xShift: 7.68055 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.66248
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.7711 zShift: 3.07921 energy: 4.7636
+MCReject   xShift: 7.69422 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.61245
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.04067 energy: 4.68271
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.09457 energy: 4.68149
+MCReject   xShift: 7.67614 crossingAngle: -39.2382 axialRotation: -29.4384 zShift: 3.07921 energy: 4.72793
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.0209 zShift: 3.07921 energy: 4.67168
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.10479 energy: 4.68157
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.027 zShift: 3.07921 energy: 4.67113
+MCReject   xShift: 7.66841 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.71862
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.12989 energy: 4.68222
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -28.821 zShift: 3.07921 energy: 4.70107
+MCReject   xShift: 7.67614 crossingAngle: -39.2498 axialRotation: -29.4384 zShift: 3.07921 energy: 4.73406
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4736 zShift: 3.07921 energy: 4.68696
+MCReject   xShift: 7.67614 crossingAngle: -38.9457 axialRotation: -29.4384 zShift: 3.07921 energy: 4.59663
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.1622 zShift: 3.07921 energy: 4.66407
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.3423 zShift: 3.07921 energy: 4.67049
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.866 zShift: 3.07921 energy: 4.80026
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.05999 energy: 4.68196
+MCReject   xShift: 7.67614 crossingAngle: -39.0617 axialRotation: -29.4384 zShift: 3.07921 energy: 4.64288
+MCReject   xShift: 7.67482 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.68754
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.1784 zShift: 3.07921 energy: 4.6639
+MCReject   xShift: 7.66879 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.71668
+MCReject   xShift: 7.67614 crossingAngle: -39.1788 axialRotation: -29.4384 zShift: 3.07921 energy: 4.69746
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.12431 energy: 4.68202
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.08491 energy: 4.6815
+MCReject   xShift: 7.66617 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.73026
+MCReject   xShift: 7.59882 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 5.28878
+MCReject   xShift: 7.67908 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.66867
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.05667 energy: 4.68206
+MCReject   xShift: 7.67493 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.68704
+MCReject   xShift: 7.72644 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.54537
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.0904 energy: 4.68148
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.1633 zShift: 3.07921 energy: 4.66405
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.6033 zShift: 3.07921 energy: 4.71345
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.04541 energy: 4.68249
+MCReject   xShift: 7.68378 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.64942
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.11766 energy: 4.68183
+MCReject   xShift: 7.67614 crossingAngle: -39.2458 axialRotation: -29.4384 zShift: 3.07921 energy: 4.73196
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.10428 energy: 4.68157
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4109 zShift: 3.07921 energy: 4.67783
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4999 zShift: 3.07921 energy: 4.6915
+MCReject   xShift: 7.66582 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.73207
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4511 zShift: 3.07921 energy: 4.68343
+MCReject   xShift: 7.67614 crossingAngle: -39.1033 axialRotation: -29.4384 zShift: 3.07921 energy: 4.66139
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4216 zShift: 3.07921 energy: 4.67922
+MCReject   xShift: 7.71698 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.88341
+MCReject   xShift: 7.6537 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.80236
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.3531 zShift: 3.07921 energy: 4.67147
+MCReject   xShift: 7.66118 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.75756
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.08618 energy: 5.01449
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07625 energy: 4.68159
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.3589 zShift: 3.07921 energy: 4.67201
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.2253 zShift: 3.07921 energy: 4.66423
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -28.5611 zShift: 3.07921 energy: 5.14472
+MCReject   xShift: 7.67614 crossingAngle: -39.3416 axialRotation: -29.4384 zShift: 3.07921 energy: 4.78516
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4604 zShift: 3.07921 energy: 4.68485
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -28.7731 zShift: 3.07921 energy: 4.71134
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.3791 zShift: 3.07921 energy: 4.67409
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.06936 energy: 4.68172
+MCReject   xShift: 7.67614 crossingAngle: -39.0151 axialRotation: -29.4384 zShift: 3.07921 energy: 4.96444
+MCReject   xShift: 7.65609 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.78756
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.05369 energy: 4.68216
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07181 energy: 4.68167
+MCReject   xShift: 7.67614 crossingAngle: -38.9199 axialRotation: -29.4384 zShift: 3.07921 energy: 4.58747
+MCReject   xShift: 7.67614 crossingAngle: -39.2842 axialRotation: -29.4384 zShift: 3.07921 energy: 4.75275
+MCReject   xShift: 7.71968 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.55385
+MCReject   xShift: 7.70495 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.58247
+MCReject   xShift: 7.67614 crossingAngle: -39.3325 axialRotation: -29.4384 zShift: 3.07921 energy: 4.77993
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.2892 zShift: 3.07921 energy: 4.66668
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.08275 energy: 4.68152
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.3938 zShift: 3.07921 energy: 4.67574
+MCReject   xShift: 7.67614 crossingAngle: -38.9354 axialRotation: -29.4384 zShift: 3.07921 energy: 4.59293
+MCReject   xShift: 7.67614 crossingAngle: -39.1814 axialRotation: -29.4384 zShift: 3.07921 energy: 4.69872
+MCReject   xShift: 7.68104 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.66045
+MCReject   xShift: 7.67614 crossingAngle: -39.1701 axialRotation: -29.4384 zShift: 3.07921 energy: 4.69312
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.3802 zShift: 3.07921 energy: 4.6742
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.5859 zShift: 3.07921 energy: 4.7093
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.8144 zShift: 3.07921 energy: 4.77957
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.09559 energy: 4.68149
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.09576 energy: 4.68149
+MCReject   xShift: 7.67614 crossingAngle: -39.2669 axialRotation: -29.4384 zShift: 3.07921 energy: 4.74329
+MCReject   xShift: 7.67614 crossingAngle: -39.0626 axialRotation: -29.4384 zShift: 3.07921 energy: 4.64326
+MCReject   xShift: 7.67614 crossingAngle: -38.8414 axialRotation: -29.4384 zShift: 3.07921 energy: 4.56227
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.08933 energy: 4.68149
+MCReject   xShift: 7.67614 crossingAngle: -39.1815 axialRotation: -29.4384 zShift: 3.07921 energy: 4.69878
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.02884 energy: 5.0215
+MCReject   xShift: 7.71378 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.56361
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.10602 energy: 5.01243
+MCReject   xShift: 7.68757 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.63511
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.10747 energy: 4.68161
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.1347 zShift: 3.07921 energy: 4.66469
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.7102 zShift: 3.07921 energy: 4.74327
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.12906 energy: 4.68219
+MCReject   xShift: 7.67614 crossingAngle: -39.0101 axialRotation: -29.4384 zShift: 3.07921 energy: 4.62129
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.1627 zShift: 3.07921 energy: 4.66406
+MCReject   xShift: 7.67614 crossingAngle: -39.1481 axialRotation: -29.4384 zShift: 3.07921 energy: 4.68239
+MCReject   xShift: 7.68297 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.65261
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -28.907 zShift: 3.07921 energy: 4.68575
+MCReject   xShift: 7.67614 crossingAngle: -38.7877 axialRotation: -29.4384 zShift: 3.07921 energy: 4.54744
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.6748 zShift: 3.07921 energy: 4.73257
+MCReject   xShift: 7.70625 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.57937
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.1514 energy: 4.6833
+MCReject   xShift: 7.67614 crossingAngle: -38.9053 axialRotation: -29.4384 zShift: 3.07921 energy: 4.58247
+MCReject   xShift: 7.67614 crossingAngle: -39.2811 axialRotation: -29.4384 zShift: 3.07921 energy: 4.75106
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.09483 energy: 4.68149
+MCReject   xShift: 7.67614 crossingAngle: -38.9146 axialRotation: -29.4384 zShift: 3.07921 energy: 4.58564
+MCReject   xShift: 7.67614 crossingAngle: -39.0695 axialRotation: -29.4384 zShift: 3.07921 energy: 4.64629
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.03347 energy: 4.68307
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.04049 energy: 4.68271
+MCReject   xShift: 7.63301 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.95164
+MCReject   xShift: 7.67614 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.10246 energy: 4.68154
+MCReject   xShift: 7.67614 crossingAngle: -39.0742 axialRotation: -29.4384 zShift: 3.07921 energy: 4.64835
+MCReject   xShift: 7.64469 crossingAngle: -39.1463 axialRotation: -29.4384 zShift: 3.07921 energy: 4.86268
+End Repack Cycles
+
+***REPACK GEOMETRY***
+xShift;        Before: 7.49027; After: 7.67614
+crossingAngle; Before: -40.0693; After: -39.1463
+axialRotation; Before: -29.4384; After: -29.4384
+zShift;        Before: 2.85102; After: 3.07921
+
+axialRotationPrime; Before: 88.4093; After: 90.0996
+zShiftPrime;        Before: 2.67716; After: 2.9307
+
+Energy;        Before: 7.93204; After: 4.68156
+
+Completed all cycles. Accepted 164/415
+Monte Carlo repack complete. Time: 25.0333min
+

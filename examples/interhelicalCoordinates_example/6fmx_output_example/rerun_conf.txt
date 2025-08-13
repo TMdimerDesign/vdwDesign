@@ -1,0 +1,24 @@
+########################################################
+#  This configuration file was automatically generated,
+#  it will rerun this job with the same options. Run as:
+#
+#  Run as:
+#
+#    % interhelicalCoordinates --configfile 
+#
+#  Job started on Fri Aug  8 13:31:05 2025
+#  on host , path 
+########################################################
+
+########################################################
+#  Options from command line arguments:
+#
+#  NOTE: command line options take priority over the
+#        ones entered with the configuration file.
+########################################################
+outputdir                     6fmx
+filename                      6fmx.pdb
+
+########################################################
+#  Options from configuration file :
+########################################################

@@ -1,0 +1,8 @@
+PDB Id	Segment #	Pos Id start	Pos Id end	Chain #	Pos start #	Pos end #	Length
+6fmx	0	A,2,TYR	A,18,ILE	0	1	17	17
+6fmx	1	A,21,ASN	A,37,ILE	0	20	36	17
+6fmx	2	A,40,PRO	A,53,GLY	0	39	52	14
+6fmx	3	A,61,LEU	A,73,ARG	0	60	72	13
+6fmx	4	A,76,TRP	A,99,ILE	0	75	98	24
+6fmx	5	A,146,HIS	A,168,LEU	0	145	167	23
+6fmx	6	A,173,VAL	A,197,ILE	0	172	196	25

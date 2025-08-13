@@ -1,0 +1,75 @@
+08_12_2025
+Self Consistent Mean Field Start Time: Tue Aug 12 08:23:52 2025
+Elapsed time of program: 0.131min
+
+Running Self Consistent Mean Field
+Initial Sequence:   LLLLLLLLLLLLLLLLLLILI
+Best Sequence:      LLLGGLLGGLLGGLLSGLILI
+Interface Sequence: L--LL--LLL-LL--LL--LI
+Initial Energy:     221
+Total Energy:       221
+VDW:                -49.3
+HBOND:              -56.4
+Self Consistent Mean Field End Time: Tue Aug 12 08:37:40 2025
+Elapsed time of program: 13.9min
+
+Monte Carlo Sequence Search Replicate 0 Start Time: Tue Aug 12 08:37:43 2025
+Elapsed time of program: 14min
+
+  - SelfPairManager energy calculation 0 Start Time: Tue Aug 12 08:37:48 2025
+Elapsed time of program: 14.1min
+
+  - SelfPairManager energy calculation 0 End Time: Tue Aug 12 08:37:59 2025
+Elapsed time of program: 14.3min
+
+- End monte carlo sequence search #0: 13min; Monte Carlo ended at Temp: 0.547
+
+- Best Sequence: LLLYALLTGLLAGLLSGLILI; Energy w/ baseline: 230
+Monte Carlo Sequence Search Replicate 0 End Time: Tue Aug 12 08:51:01 2025
+Elapsed time of program: 27.3min
+
+Compute Monomer Energy Start Time: Tue Aug 12 08:51:08 2025
+Elapsed time of program: 27.4min
+
+- Dimer - Monomer = -110 - -126 = 16.5
+Compute Monomer Energy End Time: Tue Aug 12 08:51:40 2025
+Elapsed time of program: 27.9min
+
+Backbone optimize replicate 0 Start Time: Tue Aug 12 08:51:40 2025
+Elapsed time of program: 27.9min
+
+Backbone optimize replicate 0 End Time: Tue Aug 12 09:12:50 2025
+Elapsed time of program: 49.1min
+
+Monte Carlo Sequence Search Replicate 1 Start Time: Tue Aug 12 09:12:50 2025
+Elapsed time of program: 49.1min
+
+  - SelfPairManager energy calculation 1 Start Time: Tue Aug 12 09:12:56 2025
+Elapsed time of program: 49.2min
+
+  - SelfPairManager energy calculation 1 End Time: Tue Aug 12 09:13:04 2025
+Elapsed time of program: 49.3min
+
+- End monte carlo sequence search #1: 13.8min; Monte Carlo ended at Temp: 0.547
+
+- Best Sequence: LLLYALLTGLLFALLSGLILI; Energy w/ baseline: 230
+Monte Carlo Sequence Search Replicate 1 End Time: Tue Aug 12 09:26:55 2025
+Elapsed time of program: 63.2min
+
+Compute Monomer Energy Start Time: Tue Aug 12 09:27:01 2025
+Elapsed time of program: 63.3min
+
+- Dimer - Monomer = -105 - -112 = 7.21
+Compute Monomer Energy End Time: Tue Aug 12 09:27:43 2025
+Elapsed time of program: 64min
+
+Backbone optimize replicate 1 Start Time: Tue Aug 12 09:27:43 2025
+Elapsed time of program: 64min
+
+Backbone optimize replicate 1 End Time: Tue Aug 12 09:53:04 2025
+Elapsed time of program: 89.3min
+
+Sequence,RotamerValues,Interface,InterfaceSequence,Seed,Density,Baseline,Dimer,Dimerw/Baseline,HBONDDimer,HBONDMonomer,HBOND_Optimize,HBOND_PreOptimize,IMM1REF_Dimer,IMM1REF_Monomer,IMM1REF_Optimize,IMM1REF_PreOptimize,IMM1_Dimer,IMM1_Monomer,IMM1_Optimize,IMM1_PreOptimize,Monomer,MonomerSasa,OptimizeSasa,PreBBOptimizeSasa,SequenceEntropy,SequenceProbability,Total,TotalPreOptimize,Totalw/Entropy,VDWDimer,VDWMonomer,VDW_Optimize,VDW_PreOptimize,acceptCycleNumber,acceptTemp,end_axialRotation,end_axialRotationPrime,end_crossingAngle,end_xShift,end_zShift,end_zShiftPrime,firstRepackEnergy,preOptimizeEnergy,preOptimize_axialRotation,preOptimize_axialRotationPrime,preOptimize_crossingAngle,preOptimize_xShift,preOptimize_zShift,preOptimize_zShiftPrime,preRepackTotal,replicateNumber,start_axialRotation,start_axialRotationPrime,start_crossingAngle,start_xShift,start_zShift,start_zShiftPrime,
+LLLYALLTGLLAGLLSGLILI,123002200130022003311,000110011001100110000,L--YA--TGL-AG--SG--LI,1.75501e+09,0.92,339.748,-109.59,230.158,-70.2058,-66.0963,-65.8451,-65.8451,-246.54,-283.215,-244.908,-246.352,253.446,257.46,250.45,252.741,-126.108,4433.36,3935.06,3880.02,68.1793,9.96164e-06,8.93246,17.323,298.337,-46.2903,-34.2569,-56.8726,-49.3288,482,148.395,-29.4384,88.4093,-40.0693,7.49027,2.85102,2.67716,17.3437,17.323,-29.4384,83.9549,-38.4258,7.3,2.24968,2.009,16.5175,0,-29.4384,83.9549,-38.4258,7.3,2.24968,2.009,
+LLLYALLTGLLFALLSGLILI,123002200130022003311,000110011001100110000,L--YA--TGL-FA--SG--LI,1.75501e+09,0.92,334.76,-104.698,230.062,-70.3376,-66.2281,-66.7907,-66.0369,-251.291,-291.785,-250.753,-251.138,266.526,269.662,264.273,265.956,-111.903,4541.21,3889.25,3861.66,60.833,3.44556e-05,4.86268,7.93204,290.895,-49.5949,-23.5527,-53.7709,-52.7525,516,87.0218,-29.4384,90.0996,-39.1463,7.67614,3.07921,2.9307,6.85938,7.93204,-29.4384,88.4093,-40.0693,7.49027,2.85102,2.67716,7.20578,1,-29.4384,83.9549,-38.4258,7.3,2.24968,2.009,
+Total Time: 89 minutes
